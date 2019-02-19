@@ -2,7 +2,7 @@
 
 ## 使用方法
 * [Server酱设置方法](https://github.com/egdw/mobile_monitor_android_simple/wiki/Server%E9%85%B1%E6%8E%A8%E9%80%81%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%B3%95)
-* [企业微信设置方法]()
+* [企业微信设置方法](https://github.com/egdw/mobile_monitor_android_simple/wiki/%E4%BC%81%E4%B8%9A%E5%BE%AE%E4%BF%A1%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%B3%95)
 
 ## 目的
 目前一个Iphone 一个小米.
