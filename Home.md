@@ -1,4 +1,5 @@
 # 恶搞大王手机监听器
+一款轻量级的监听Android手机短信电话通知->推送到微信或企业微信的软件
 
 ## 使用方法
 * [Server酱设置方法](https://github.com/egdw/mobile_monitor_android_simple/wiki/Server%E9%85%B1%E6%8E%A8%E9%80%81%E8%AE%BE%E7%BD%AE%E6%96%B9%E6%B3%95)
