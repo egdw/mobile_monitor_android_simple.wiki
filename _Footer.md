@@ -1,1 +1,1 @@
-有疑问请issus或者联系**hongdeyan1997@gamil.com**进行反馈
+有疑问请issus进行反馈
